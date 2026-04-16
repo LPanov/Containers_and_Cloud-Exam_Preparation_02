@@ -19,3 +19,4 @@ override.tf.json
 .terraformrc
 terraform.rc
 Task-2/.terraform.lock.hcl
+.terraform.lock.hcl

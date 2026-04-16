@@ -1,0 +1,11 @@
+groups:
+- name: probe-alerts
+  rules:
+  - alert: ProbeDurationTooHigh
+    expr: probe_duration_seconds > 0.01
+    for: 5s
+    labels:
+      severity: warning
+    annotations:
+      summary: "The probe duration is too high."
+      description: "Triggered when the probe duration exceeds 0.01 seconds for more than 1 minute."
